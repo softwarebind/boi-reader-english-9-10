@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "slug": "english-9-10",
+  "repo": "softwarebind/boi-reader-english-9-10",
+  "title": "English For Today",
+  "subtitle": "Classes Nine and Ten",
+  "classLevels": [
+    9,
+    10
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 208,
+  "totalPages": 208,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-21T18:57:41.904Z"
+}
